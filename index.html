@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#040711" />
+    <meta name="description" content="Neon Vanguard 3D - voo de caça entre florestas e uma metrópole futurista." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>Neon Vanguard // 3D</title>
+    <script type="module" crossorigin src="./assets/index-Co6LE7GV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B-tdiYQO.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div class="cinema-bars" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="speed-lines" id="speed-lines" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-glyph">NV</div>
+        <div>
+          <span>NEON VANGUARD</span>
+          <small>GREENLINE // NEO-TÓQUIO</small>
+        </div>
+      </div>
+      <button id="pause" class="pause" aria-label="Pausar">Ⅱ</button>
+    </header>
+
+    <section class="hud" id="hud">
+      <div class="hud-block">
+        <span>SCORE</span>
+        <strong id="score">000000</strong>
+      </div>
+      <div class="hud-block right">
+        <span>VELOCIDADE</span>
+        <strong id="speed">000</strong>
+      </div>
+      <div class="wing-status">
+        <span>ESQUADRÃO</span>
+        <strong>WING 03</strong>
+      </div>
+    </section>
+
+    <div class="shield" id="shield">
+      <span>ESCUDO</span>
+      <div id="shield-bars"><i></i><i></i><i></i></div>
+    </div>
+
+    <section class="menu" id="menu">
+      <div class="menu-grid"></div>
+      <div class="mission">
+        <p class="status"><i></i> MISSÃO // GREENLINE</p>
+        <h1>ENTRE AS<br><em>TORRES.</em></h1>
+        <p class="brief">Cruze a floresta rumo à cidade suspensa. Voe com seu esquadrão, desvie dos caças inimigos e toque para abrir fogo.</p>
+        <div class="data-row">
+          <div><span>REGIÃO</span><strong>NEO-TÓQUIO</strong></div>
+          <div><span>ESQUADRÃO</span><strong class="danger">WING 03</strong></div>
+        </div>
+        <button id="start" class="start"><span>INICIAR VOO</span><b>→</b></button>
+        <small class="hint">ARRASTE PARA PILOTAR · TOQUE PARA DISPARAR</small>
+      </div>
+    </section>
+
+    <div class="toast" id="toast"></div>
+  </body>
+</html>
